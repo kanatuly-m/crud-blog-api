@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Blog CRUD</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Blog CRUD</h1>
+        <form id="createForm">
+            <input id="title" placeholder="Title" required>
+            <textarea id="body" placeholder="Body" required>
+
+            </textarea><input id="author" placeholder="Author">
+            <button type="submit">Create</button><p id="createMsg">
+
+            </p>
+        </form>
+        <section>
+            <div class="row">
+                <h2>All Posts</h2>
+                <button id="refreshBtn">Refresh</button>
+            </div>
+            <div id="posts">
+            </div>
+        </section>
+        <section>
+            <h2>Update/Delete</h2>
+            <input id="idField" placeholder="Blog id">
+            <input id="upTitle" placeholder="Title">
+            <textarea id="upBody" placeholder="Body"></textarea>
+            <input id="upAuthor" placeholder="Author">
+            <div class="row">
+                <button id="updateBtn" type="button">Update</button>
+                <button id="deleteBtn" type="button" class="danger">Delete</button>
+            </div>
+            <p id="actionMsg"></p>
+        </section>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
